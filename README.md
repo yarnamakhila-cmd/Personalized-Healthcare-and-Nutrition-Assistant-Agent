@@ -1,0 +1,2 @@
+# Personalized-Healthcare-and-Nutrition-Assistant-Agent
+The Personalized Healthcare and Nutrition Assistant Agent is an AI-powered system that provides personalized meal plans, tracks daily food intake, analyses nutritional values, and offers healthy eating recommendations. Using IBM watsonx Orchestrate, IBM Granite, and IBM Cloud, it helps users make informed food choices and maintain balanced eating 
